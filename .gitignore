@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.env
+data/
+samples/
+*.wav
+*.mp4
+*.mov
