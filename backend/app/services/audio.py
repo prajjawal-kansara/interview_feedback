@@ -43,7 +43,7 @@ def extract_audio(video_path: Path, wav_path: Path) -> Path:
             "-vn", "-ac", "1", "-ar", "16000",
             str(wav_path),
         ],
-        capture_output=True, text=True, timeout=600,
+        capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600,
     )
     if result.returncode != 0 or not wav_path.exists():
         raise AudioError(f"Audio extraction failed: {result.stderr[-300:]}")
