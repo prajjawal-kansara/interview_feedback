@@ -8,3 +8,5 @@ WHISPER_MODEL = "base"
 WHISPER_DEVICE = "cpu"
 WHISPER_COMPUTE = "int8"
 MAX_UPLOAD_MB = 200
+
+ALLOWED_EXTENSIONS = {".mp4", ".mov", ".m4v", ".webm", ".mkv"}
