@@ -1,4 +1,14 @@
 from pydantic import BaseModel
+from typing import Literal
+
+class JobStatus(BaseModel):
+    job_id: str
+    status: Literal["queued", "processing", "done", "failed"]
+    stage: str | None = None
+    error: str | None = None
+    filename: str | None = None
+    created_at: float
+    updated_at: float
 
 
 class Word(BaseModel):
