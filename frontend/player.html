@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transcript · Interview Feedback</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <a href="/">← New upload</a>
+      <p id="meta" class="muted"></p>
+    </header>
+
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+
+    <div id="layout" class="layout" hidden>
+      <section class="video-pane">
+        <video id="video" controls preload="metadata"></video>
+        <p id="video-error" class="error" role="alert"></p>
+      </section>
+      <section class="transcript-pane">
+        <div id="transcript" aria-label="Transcript"></div>
+      </section>
+    </div>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/player.js"></script>
+</body>
+</html>

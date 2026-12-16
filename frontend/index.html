@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interview Feedback</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="container narrow">
+    <h1>Interview answer feedback</h1>
+    <p class="muted">Upload a recording of your answer. You'll get a transcript where every word links to its moment in the video.</p>
+
+    <form id="upload-form" class="card">
+      <label for="file">Video file (mp4, mov, m4v, webm, mkv; max 200 MB)</label>
+      <input id="file" type="file" accept="video/*,.mkv" required>
+      <button id="submit" type="submit">Upload and transcribe</button>
+      <progress id="progress" max="1" value="0" hidden></progress>
+      <p id="status" role="status" aria-live="polite"></p>
+      <p id="error" class="error" role="alert"></p>
+    </form>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/upload.js"></script>
+</body>
+</html>
